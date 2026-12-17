@@ -3883,7 +3883,7 @@ export default function Home() {
                     {historyPagination.items.map((trx) => (
                       <div
                         key={trx.id}
-                        className="flex items-center gap-3 border border-gray-100 rounded-lg p-3"
+                        className="grid grid-cols-[3rem_minmax(0,1fr)] items-start gap-3 border border-gray-100 rounded-lg p-3 md:grid-cols-[3rem_minmax(0,1fr)_minmax(0,12rem)]"
                       >
                         <img
                           onError={(e) => {
@@ -3894,9 +3894,9 @@ export default function Home() {
                           }}
                           src={trx.gambar}
                           alt={trx.game}
-                          className="w-12 h-12 rounded-lg object-cover"
+                          className="w-12 h-12 shrink-0 rounded-lg object-cover"
                         />
-                        <div className="flex-1">
+                        <div className="min-w-0">
                           <div className="font-medium text-gray-800 text-sm">
                             {trx.game}
                           </div>
@@ -3907,11 +3907,11 @@ export default function Home() {
                             {trx.kodeTransaksi}
                           </div>
                         </div>
-                        <div className="text-right">
+                        <div className="col-span-2 min-w-0 border-t border-gray-100 pt-3 text-right md:col-span-1 md:border-t-0 md:pt-0">
                           <div className="text-orange-600 font-semibold text-sm">
                             Rp {trx.harga.toLocaleString("id-ID")}
                           </div>
-                          <span className="text-xs text-green-600 block mb-1">
+                          <span className="flex flex-wrap justify-end gap-1 text-xs text-green-600 mb-1">
                             <Status label={payLabel(trx)} />{" "}
                             <Status label={topLabel(trx)} />
                           </span>
@@ -5198,3 +5198,6 @@ export default function Home() {
     </div>
   );
 }
+
+
+
