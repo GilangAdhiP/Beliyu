@@ -1,430 +1,279 @@
 <div align="center">
-  <img src="public/images/logoapp.png" alt="Beliyu" width="500" />
-
+  <img src="public/images/logoapp.png" alt="Beliyu" width="140" />
   <h1>BELIYU</h1>
-
   <p><strong>Game Top-Up E-Commerce Platform</strong></p>
-
   <p>Aplikasi e-commerce produk digital berbasis web.</p>
-
   <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white" alt="Supabase" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Brevo-008F72" alt="Brevo" />
   <img src="https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white" alt="Vercel" />
-
-  <p>
-    <a href="https://beliyu.vercel.app/">Live Demo</a> |
-    <a href="https://github.com/GilangAdhiP/Beliyu">Repository</a>
-  </p>
+  <p><a href="https://beliyu.vercel.app/">Live Demo</a> · <a href="https://github.com/GilangAdhiP/Beliyu">Repository</a></p>
 </div>
 
 ---
 
 ## Tentang Beliyu
 
-Beliyu merupakan aplikasi e-commerce berbasis web yang dikembangkan untuk memenuhi tugas mata kuliah E-Commerce.
+Beliyu merupakan aplikasi e-commerce berbasis web yang dikembangkan untuk memenuhi tugas mata kuliah E-Commerce. Aplikasi ini mendemonstrasikan proses pembelian produk digital berupa top up game, mulai dari pemilihan produk hingga pembayaran, riwayat transaksi, dan layanan pelanggan.
 
-Aplikasi ini mendemonstrasikan proses pembelian produk digital berupa top up game, mulai dari pemilihan produk, pemesanan, simulasi pembayaran, pelacakan transaksi, hingga layanan pelanggan.
+Beliyu menyediakan antarmuka responsif untuk pengguna dan administrator, dengan database terpusat serta pengiriman email transaksi.
 
-Beliyu memiliki antarmuka responsif, database terpusat, sistem autentikasi pengguna, pengiriman email transaksi, serta dashboard administrator.
-
-> **Pemberitahuan:** Beliyu merupakan prototipe akademik. Seluruh pembayaran bersifat simulasi dan tidak melibatkan transfer uang maupun pengiriman saldo game secara nyata.
-
-## Daftar Isi
-
-- [Jenis Pengguna](#jenis-pengguna)
-- [Fitur Aplikasi](#fitur-aplikasi)
-- [Teknologi](#teknologi)
-- [Alur Transaksi](#alur-transaksi)
-- [Panduan Penggunaan](#panduan-penggunaan)
-- [Struktur Proyek](#struktur-proyek)
-- [Instalasi Lokal](#instalasi-lokal)
-- [Konfigurasi Environment](#konfigurasi-environment)
-- [Deployment](#deployment)
-- [Keamanan dan Privasi](#keamanan-dan-privasi)
-- [Tim Pengembang](#tim-pengembang)
-- [Status Proyek](#status-proyek)
-
----
-
-## Jenis Pengguna
-
-Beliyu menyediakan tiga jenis akses:
-
-| Pengguna      | Keterangan                                                   |
-| ------------- | ------------------------------------------------------------ |
-| Guest         | Pengguna yang dapat melakukan pemesanan tanpa membuat akun.  |
-| Customer      | Pengguna terdaftar yang memiliki akun dan riwayat transaksi. |
-| Administrator | Pengguna dengan hak akses khusus untuk mengelola aplikasi.   |
-
----
+> **Catatan:** Pembayaran QR pada Beliyu merupakan simulasi untuk pembelajaran. Aplikasi tidak memproses pembayaran uang nyata atau mengirimkan saldo game secara nyata.
 
 ## Fitur Aplikasi
 
-### Fitur Guest dan Customer
-
-- Katalog game.
-- Pencarian game.
-- Game populer dan top up favorit.
-- Pemilihan nominal dan harga.
-- Pemesanan tanpa login.
-- Simulasi pembayaran menggunakan QR Code.
-- Pembaruan status pembayaran otomatis.
-- Batas waktu pembayaran 15 menit.
-- Pengiriman bukti transaksi melalui email.
-- Pelacakan transaksi.
-- Pengajuan dan pelacakan komplain.
-- Percakapan dengan administrator.
-
-### Fitur Akun Customer
-
-- Registrasi akun.
-- Verifikasi email.
-- Login dan logout.
-- Pengelolaan informasi pribadi.
-- Riwayat transaksi.
-- Riwayat komplain.
-- Perubahan password.
-- Reset password melalui email.
-- Penghapusan akun dengan konfirmasi password.
-
-### Fitur Administrator
-
-- Dashboard statistik transaksi.
-- Ringkasan penjualan simulasi.
-- Grafik penjualan periode 7 dan 30 hari.
-- Statistik produk terlaris.
-- Pemantauan jumlah pelanggan.
-- Pengelolaan produk game.
-- Pengunggahan gambar produk.
-- Pengelolaan nominal dan harga.
-- Aktivasi dan deaktivasi produk.
-- Pencarian dan penyaringan transaksi.
-- Pemantauan status pembayaran.
-- Pengelolaan komplain pelanggan.
-- Balasan manual dan chat cepat.
-- Pembaruan status komplain.
-
-### Fitur Otomatisasi Sistem
-
-- Pembuatan kode transaksi unik.
-- Pembuatan kode tiket komplain unik.
-- Pembaruan status transaksi berdasarkan batas waktu.
-- Penghapusan transaksi kedaluwarsa sesuai masa penyimpanan.
-- Perlindungan transaksi yang memiliki komplain.
-- Pengiriman bukti transaksi melalui email.
-
----
-
-## Teknologi
-
-| Teknologi    | Fungsi                                                          |
-| ------------ | --------------------------------------------------------------- |
-| Next.js      | Framework aplikasi web dan API server.                          |
-| React        | Pengembangan antarmuka pengguna.                                |
-| Tailwind CSS | Styling dan tata letak responsif.                               |
-| JavaScript   | Logika dan interaksi aplikasi.                                  |
-| Supabase     | Autentikasi, database, penyimpanan gambar, dan layanan backend. |
-| PostgreSQL   | Penyimpanan data relasional.                                    |
-| Brevo        | Pengiriman email bukti transaksi.                               |
-| Git          | Pengelolaan versi source code.                                  |
-| GitHub       | Penyimpanan repository proyek.                                  |
-| Vercel       | Deployment dan hosting aplikasi.                                |
-
----
+| Sisi pengguna | Sisi administrator |
+| --- | --- |
+| Katalog game dan pilihan nominal | Dashboard statistik transaksi |
+| Pemesanan sebagai tamu atau pelanggan | Pengelolaan produk game |
+| Registrasi dan login | Pengaturan nominal dan harga |
+| Simulasi pembayaran QR | Pengaturan status aktif produk |
+| Bukti transaksi melalui email | Pemantauan transaksi dan status top up |
+| Riwayat dan pelacakan transaksi | Laporan penjualan |
+| Pengajuan dan pelacakan komplain | Balasan dan penyelesaian komplain |
+| Pengelolaan profil dan akun | Pemantauan data pelanggan |
 
 ## Alur Transaksi
 
 ```mermaid
 flowchart TD
-    A[Buka Beliyu] --> B[Pilih Game]
-    B --> C[Masukkan ID Game dan Pilih Nominal]
-    C --> D[Checkout]
-    D --> E[QR Pembayaran Simulasi]
-    E --> F{Konfirmasi sebelum 15 menit?}
-    F -->|Ya| G[Konfirmasi Berhasil]
-    F -->|Tidak| H[Transaksi Kedaluwarsa]
-    G --> I[Pengiriman Bukti Email]
-    G --> J[Riwayat atau Pelacakan Transaksi]
-    J --> K{Ada Kendala?}
-    K -->|Ya| L[Ajukan Komplain]
-    K -->|Tidak| M[Selesai]
-    L --> N[Admin Menangani Komplain]
-    N --> M
+    A[Pilih game dan nominal] --> B[Isi informasi pemesanan]
+    B --> C[QR pembayaran simulasi]
+    C --> D[Konfirmasi simulasi]
+    D --> E[Status pembayaran diperbarui]
+    E --> F[Riwayat atau pelacakan transaksi]
+    E --> G[Pengiriman bukti melalui email]
+    F --> H[Komplain jika diperlukan]
+    H --> I[Admin menanggapi komplain]
 ```
 
----
+## Teknologi
 
-## Panduan Penggunaan
+| Teknologi | Fungsi |
+| --- | --- |
+| Next.js | Framework aplikasi web dan API server |
+| React | Antarmuka pengguna |
+| Tailwind CSS | Styling dan tata letak responsif |
+| Supabase | Database, autentikasi, dan layanan backend |
+| PostgreSQL | Penyimpanan data relasional |
+| Brevo | Pengiriman email transaksi |
+| GitHub | Version control dan repository |
+| Vercel | Deployment aplikasi |
 
-Aplikasi dapat diakses melalui:
+## Panduan Penggunaan Aplikasi
 
-**https://beliyu.vercel.app/**
+Panduan berikut menggunakan gambar dari tampilan Beliyu. Seluruh pembelian adalah **simulasi**, bukan pembayaran uang asli atau pengiriman saldo game.
 
-### 1. Mengakses Halaman Utama
+### A. Pengguna tanpa akun (Guest)
 
-1. Buka website Beliyu melalui browser.
-2. Lihat daftar game populer atau top up favorit.
-3. Gunakan kolom pencarian untuk menemukan game.
-4. Buka menu Game untuk melihat katalog yang tersedia.
-5. Pilih game yang ingin dipesan.
+#### 1. Buka Beliyu
 
-### 2. Pemesanan sebagai Guest
+Kunjungi [beliyu.vercel.app](https://beliyu.vercel.app/). Pada halaman Beranda, pengguna dapat melihat game populer dan mencari game melalui kolom pencarian.
 
-Guest dapat melakukan pemesanan tanpa membuat akun.
+![Halaman beranda Beliyu](docs/screenshots/01-beranda.jpg)
 
-1. Pilih game yang diinginkan.
-2. Masukkan ID pengguna game.
-3. Masukkan ID zona apabila diperlukan.
-4. Pilih nominal top up.
-5. Masukkan email yang aktif.
-6. Periksa kembali informasi pemesanan.
-7. Klik Beli Sekarang.
-8. Sistem akan menampilkan QR pembayaran simulasi.
+#### 2. Pilih game
 
-### 3. Simulasi Pembayaran
+Klik menu **Game**, lalu klik **TOP UP** pada game yang diinginkan.
 
-1. Pindai QR Code menggunakan kamera smartphone.
-2. Buka tautan yang terdapat pada QR Code.
-3. Ikuti proses konfirmasi pembayaran simulasi.
-4. Tunggu status transaksi diperbarui.
-5. Setelah konfirmasi berhasil, periksa bukti transaksi melalui email.
-6. Simpan kode transaksi untuk keperluan pelacakan.
+![Katalog game Beliyu](docs/screenshots/02-katalog.jpg)
 
-**Ketentuan pembayaran:**
+#### 3. Isi informasi pemesanan
 
-- QR pembayaran memiliki batas waktu 15 menit.
-- Transaksi yang melewati batas waktu akan menjadi kedaluwarsa.
-- Pengguna dapat membuat transaksi baru apabila transaksi sebelumnya kedaluwarsa.
-- Pembayaran hanya merupakan simulasi dan tidak membutuhkan transfer uang.
+Masukkan ID pengguna game dan Zone ID jika diperlukan. Pilih nominal top up, isi email pesanan, periksa item serta total harga di bagian Checkout, lalu klik **Beli Sekarang** jika data sudah sesuai.
 
-### 4. Registrasi Akun Customer
+![Formulir pemesanan dan ringkasan checkout](docs/screenshots/03-pemesanan.jpg)
 
-1. Buka menu Login.
-2. Pilih Daftar di sini.
-3. Masukkan nama dan alamat email aktif.
-4. Buat password minimal 8 karakter.
-5. Masukkan konfirmasi password.
-6. Selesaikan proses registrasi.
-7. Lakukan verifikasi email jika diminta.
-8. Login menggunakan akun yang telah terdaftar.
+> ID dan email pada gambar hanyalah data contoh. Gunakan alamat email demo yang dapat diakses sendiri jika ingin menguji pengiriman bukti transaksi.
 
-### 5. Menggunakan Akun Customer
+#### 4. Lakukan pembayaran simulasi
 
-Setelah login, Customer dapat melakukan pemesanan seperti Guest.
+Setelah pesanan dibuat, halaman pembayaran menampilkan QR simulasi. Buka QR dengan perangkat yang dapat memindainya, lalu ikuti konfirmasi simulasi. QR berlaku selama 15 menit. Tidak perlu mentransfer uang.
 
-Perbedaannya, transaksi Customer terhubung dengan akun sehingga dapat dilihat kembali melalui riwayat transaksi.
+<!-- SLOT: ![Halaman QR pembayaran simulasi](docs/screenshots/11-qr-simulasi.jpg) -->
 
-Menu Akun menyediakan:
+#### 5. Periksa hasil transaksi
 
-| Menu              | Fungsi                                       |
-| ----------------- | -------------------------------------------- |
-| Informasi Pribadi | Melihat dan memperbarui informasi profil.    |
-| Riwayat Transaksi | Melihat data dan status pemesanan.           |
-| Komplain Saya     | Melihat keluhan dan tanggapan administrator. |
-| Ubah Password     | Mengganti password akun.                     |
-| Keluar dari Akun  | Mengakhiri sesi login.                       |
-| Hapus Akun        | Menghapus akun dengan konfirmasi password.   |
+Setelah konfirmasi berhasil, status pembayaran diperbarui. Simpan kode transaksi BLY-SIM untuk pelacakan. Bukti transaksi dikirim melalui email apabila layanan email berhasil mengirimkannya.
 
-### 6. Lupa Password
+<!-- SLOT: ![Pembayaran simulasi berhasil](docs/screenshots/12-pembayaran-berhasil.jpg) -->
+<!-- SLOT: ![Bukti transaksi melalui email](docs/screenshots/13-bukti-email.jpg) -->
 
-1. Buka halaman Login.
-2. Pilih Lupa Password.
-3. Masukkan email akun yang terdaftar.
-4. Kirim permintaan reset password.
-5. Periksa kotak masuk atau folder spam email.
-6. Buka tautan reset yang diterima.
-7. Masukkan password baru dan konfirmasinya.
+#### 6. Buka pusat bantuan
 
-### 7. Pelacakan Transaksi
+Klik **Bantuan**. Terdapat pilihan Lacak Transaksi, Ajukan Komplain, dan Lacak Komplain.
 
-1. Buka menu Bantuan.
-2. Pilih Lacak Transaksi.
-3. Masukkan kode transaksi yang diawali `BLY-SIM`.
-4. Untuk Guest, masukkan email yang digunakan saat pemesanan.
-5. Jalankan pencarian transaksi.
-6. Sistem menampilkan informasi pesanan apabila data dan hak akses sesuai.
+![Pusat bantuan Beliyu](docs/screenshots/04-bantuan.jpg)
 
-Customer juga dapat melihat transaksi miliknya melalui Riwayat Transaksi pada menu Akun.
+#### 7. Lacak transaksi
 
-### 8. Mengajukan Komplain
+Klik **Lacak Transaksi**. Masukkan kode transaksi berawalan BLY-SIM dan email sesuai pesanan, kemudian klik tombol pelacakan.
 
-1. Buka menu Bantuan.
-2. Pilih Ajukan Komplain.
-3. Pilih kategori kendala.
-4. Masukkan kode transaksi yang valid.
-5. Lengkapi informasi email dan deskripsi kendala.
-6. Klik Kirim Komplain.
-7. Simpan kode tiket yang diberikan sistem.
+![Formulir lacak transaksi](docs/screenshots/05-lacak-transaksi.jpg)
 
-Kategori komplain meliputi:
+<!-- SLOT: ![Hasil pelacakan transaksi](docs/screenshots/14-hasil-lacak-transaksi.jpg) -->
 
-- Top Up Belum Masuk.
-- Masalah Pembayaran.
-- Kesalahan ID Game.
-- Pesanan Bermasalah.
-- Komplain Lainnya.
+#### 8. Ajukan komplain
 
-Customer juga dapat mengakses komplain melalui menu Komplain Saya.
+Kembali ke menu Bantuan dan pilih **Ajukan Komplain**. Pilih jenis kendala, masukkan ID transaksi yang sudah dibayar, email yang sesuai, dan deskripsi kendala. Klik **Kirim Komplain**, kemudian simpan kode tiket BLY-CS.
 
-### 9. Pelacakan Komplain
+![Formulir pengajuan komplain](docs/screenshots/06-ajukan-komplain.jpg)
 
-1. Buka menu Bantuan.
-2. Pilih Lacak Komplain.
-3. Masukkan kode tiket yang diawali `BLY-CS`.
-4. Untuk Guest, masukkan email komplain.
-5. Jalankan pencarian.
-6. Lihat status komplain dan tanggapan administrator.
-7. Kirim balasan apabila diperlukan dan tiket masih terbuka.
+![Tombol kirim komplain](docs/screenshots/06-ajukan-komplain-bawah.jpg)
 
-**Status komplain:**
+#### 9. Lacak komplain
 
-| Status   | Keterangan                                       |
-| -------- | ------------------------------------------------ |
-| Menunggu | Komplain telah diterima dan menunggu penanganan. |
-| Diproses | Komplain sedang diperiksa oleh administrator.    |
-| Selesai  | Komplain telah diselesaikan dan tiket ditutup.   |
+Pilih **Lacak Komplain**, masukkan kode tiket BLY-CS dan email sesuai komplain. Pengguna dapat melihat status tiket dan balasan admin serta membalas jika tiket belum selesai.
 
-> Kode transaksi `BLY-SIM` berbeda dengan kode tiket komplain `BLY-CS`.
+![Formulir lacak komplain](docs/screenshots/07-lacak-komplain.jpg)
 
-### 10. Penggunaan Administrator
+<!-- SLOT: ![Detail tiket dan percakapan](docs/screenshots/15-detail-komplain.jpg) -->
 
-Halaman Administrator hanya dapat diakses menggunakan akun yang memiliki peran Admin.
+> **Perbedaan kode:** BLY-SIM digunakan untuk melacak transaksi; BLY-CS digunakan untuk melacak tiket komplain.
 
-#### Dashboard
+### B. Pengguna terdaftar (Customer)
 
-Administrator dapat melihat:
+#### 1. Buka login
 
-- Total transaksi.
-- Pembayaran simulasi berhasil.
-- Transaksi menunggu pembayaran.
-- Transaksi kedaluwarsa.
-- Total penjualan simulasi.
-- Tingkat keberhasilan transaksi.
-- Jumlah pelanggan terdaftar.
-- Produk aktif.
-- Komplain aktif.
-- Grafik penjualan.
-- Produk terlaris.
+Klik **Login** pada navigasi atas. Pengguna yang belum memiliki akun dapat memilih **Daftar di sini**.
 
-#### Pengelolaan Produk
+![Halaman login Beliyu](docs/screenshots/08-login.jpg)
 
-1. Buka menu Produk.
-2. Pilih Tambah Produk Baru atau Edit.
-3. Masukkan nama game dan publisher.
-4. Unggah gambar produk.
-5. Atur kebutuhan ID pengguna dan ID zona.
-6. Simpan perubahan.
+#### 2. Daftar dan verifikasi akun
 
-#### Pengelolaan Nominal
+Isi nama, email, password, dan konfirmasi password. Klik **Daftar** lalu periksa email untuk menyelesaikan konfirmasi akun.
 
-1. Buka menu Produk.
-2. Pilih game yang akan dikelola.
-3. Klik Kelola Nominal.
-4. Tambahkan atau edit nominal.
-5. Tentukan harga paket.
-6. Simpan perubahan.
-7. Atur status aktif atau nonaktif sesuai kebutuhan.
+![Formulir pendaftaran akun](docs/screenshots/09-registrasi.jpg)
 
-#### Pengelolaan Transaksi
+<!-- SLOT: ![Email konfirmasi akun](docs/screenshots/16-konfirmasi-akun.jpg) -->
 
-1. Buka menu Transaksi.
-2. Cari pesanan berdasarkan kode transaksi, email, atau nama game.
-3. Gunakan filter berdasarkan status transaksi.
-4. Periksa detail pemesanan dan status pembayaran simulasi.
-5. Lihat transaksi yang berkaitan dengan komplain apabila tersedia.
+#### 3. Masuk ke akun
 
-#### Pengelolaan Komplain
+Kembali ke halaman Login dan gunakan email serta password yang telah terdaftar.
 
-1. Buka menu Komplain.
-2. Pilih tiket pelanggan yang akan ditangani.
-3. Periksa informasi dan transaksi terkait.
-4. Gunakan Terima & Proses Komplain untuk memulai penanganan.
-5. Kirim tanggapan manual apabila diperlukan.
-6. Gunakan Selesaikan Komplain setelah pemeriksaan selesai.
+![Formulir login akun](docs/screenshots/08-login.jpg)
 
----
+#### 4. Buka menu Akun
+
+Pilih menu **Akun** untuk mengakses fitur pelanggan, seperti profil, riwayat transaksi, dan komplain.
+
+<!-- SLOT: ![Dashboard customer](docs/screenshots/17-akun-customer.jpg) -->
+
+#### 5. Lakukan top up dan periksa riwayat
+
+Pilih game dan ikuti proses top up seperti pada panduan Guest. Setelah selesai, buka menu riwayat untuk melihat transaksi yang terkait dengan akun tersebut.
+
+![Contoh proses pemesanan](docs/screenshots/03-pemesanan.jpg)
+
+<!-- SLOT: ![Riwayat transaksi customer](docs/screenshots/18-riwayat-transaksi.jpg) -->
+
+#### 6. Ajukan dan pantau komplain
+
+Buka fitur komplain, pilih transaksi yang sesuai, isi kendala, dan kirimkan laporan. Pantau status serta balasan administrator.
+
+<!-- SLOT: ![Komplain customer](docs/screenshots/19-komplain-customer.jpg) -->
+
+#### 7. Kelola akun
+
+Pengguna dapat mengelola profil, mengganti password, keluar dari akun, atau menghapus akun dengan konfirmasi password. Penghapusan akun menghilangkan akses ke riwayat akun lama; lakukan hanya pada akun demo jika sedang menguji fitur ini.
+
+<!-- SLOT: ![Pengaturan profil dan akun](docs/screenshots/20-pengaturan-akun.jpg) -->
+<!-- SLOT: ![Konfirmasi hapus akun](docs/screenshots/21-hapus-akun.jpg) -->
+
+#### 8. Lupa password
+
+Pada halaman Login, klik **Lupa password?**. Masukkan email akun dan pilih **Kirim tautan reset**. Ikuti petunjuk pada email untuk membuat password baru.
+
+![Halaman lupa password](docs/screenshots/10-lupa-password.jpg)
+
+### C. Administrator
+
+Akses administrator hanya untuk akun dengan peran admin yang telah diberi izin. Jangan membagikan kredensial admin dalam README, video, ataupun repository.
+
+#### 1. Login sebagai admin
+
+Buka Login dan masuk menggunakan akun administrator yang berwenang.
+
+![Halaman login](docs/screenshots/08-login.jpg)
+
+#### 2. Lihat dashboard
+
+Dashboard menampilkan ringkasan transaksi, pembayaran simulasi, penjualan, pengguna, produk, dan komplain.
+
+<!-- SLOT: ![Dashboard administrator](docs/screenshots/22-dashboard-admin.jpg) -->
+
+#### 3. Kelola produk game
+
+Buka pengelolaan game. Admin dapat menambah atau mengubah data game, gambar, serta status aktif produk.
+
+<!-- SLOT: ![Pengelolaan game admin](docs/screenshots/23-kelola-game.jpg) -->
+
+#### 4. Kelola nominal dan harga
+
+Pilih game yang ingin dikelola. Tambahkan atau ubah pilihan nominal, harga, dan status ketersediaannya.
+
+<!-- SLOT: ![Pengelolaan nominal dan harga](docs/screenshots/24-kelola-nominal.jpg) -->
+
+#### 5. Pantau transaksi
+
+Buka menu transaksi untuk melihat data pesanan dan status pembayaran, termasuk transaksi Guest dan Customer. Status pembayaran simulasi diperbarui setelah QR dikonfirmasi.
+
+<!-- SLOT: ![Daftar transaksi admin](docs/screenshots/25-transaksi-admin.jpg) -->
+
+#### 6. Tangani komplain
+
+Buka menu komplain, pilih tiket, baca keluhan, dan kirim tanggapan atau gunakan chat cepat. Kelola status tiket dari Menunggu, Diproses, hingga Selesai sesuai kondisi penanganan.
+
+<!-- SLOT: ![Pengelolaan komplain](docs/screenshots/26-komplain-admin.jpg) -->
+<!-- SLOT: ![Balasan dan chat cepat admin](docs/screenshots/27-chat-cepat-admin.jpg) -->
+
+#### 7. Periksa pelanggan
+
+Buka bagian pengelolaan atau pemantauan pengguna untuk melihat data pelanggan terdaftar.
+
+<!-- SLOT: ![Daftar pelanggan admin](docs/screenshots/28-pelanggan-admin.jpg) -->
+
+#### 8. Lihat laporan penjualan
+
+Buka laporan penjualan untuk melihat rangkuman transaksi simulasi. Gunakan fitur ekspor laporan yang tersedia bila diperlukan.
+
+<!-- SLOT: ![Laporan penjualan](docs/screenshots/29-laporan-penjualan.jpg) -->
+
+> **Dokumentasi gambar:** Gambar halaman publik di atas diambil dari aplikasi yang berjalan. Gambar hasil pembayaran, halaman setelah login, dan bagian admin belum tersedia. Langkahnya tetap ditulis agar panduan dapat dilengkapi tanpa menampilkan kredensial atau data pribadi.
 
 ## Struktur Proyek
+
+Struktur utama (ringkas):
 
 ```text
 Beliyu/
 ├── app/
-│   ├── api/
-│   │   ├── hapus-akun/
-│   │   ├── komplain-guest/
-│   │   └── pembayaran-simulasi/
-│   │       ├── create/
-│   │       ├── confirm/
-│   │       ├── status/
-│   │       └── track/
-│   ├── simulasi-bayar/
-│   ├── favicon.ico
-│   ├── globals.css
-│   ├── layout.js
-│   └── page.js
-├── lib/
-│   ├── brevo.js
-│   ├── receipt-email.js
-│   ├── supabase-server.js
-│   └── supabase.js
-├── public/
-│   └── images/
-├── next.config.mjs
-├── package.json
-├── package-lock.json
-├── .gitignore
-└── README.md
+│   ├── api/                  # Endpoint backend
+│   ├── simulasi-bayar/       # Halaman simulasi pembayaran
+│   ├── page.js              # Antarmuka utama
+│   └── layout.js            # Layout dan metadata
+├── lib/                     # Integrasi Supabase dan email
+├── public/images/           # Logo dan aset produk
+├── next.config.mjs          # Konfigurasi Next.js
+├── package.json             # Dependensi dan scripts
+├── docs/screenshots/        # Gambar panduan penggunaan
+└── README.md                # Dokumentasi proyek
 ```
-
----
 
 ## Instalasi Lokal
 
-### Prasyarat
-
-Pastikan perangkat telah memiliki:
-
-- Git.
-- Node.js yang kompatibel dengan versi Next.js proyek.
-- npm.
-- Konfigurasi Supabase.
-- Konfigurasi Brevo.
-
-### Clone Repository
+Prasyarat: Git, Node.js yang kompatibel dengan versi Next.js proyek, npm, serta konfigurasi Supabase dan Brevo yang sesuai.
 
 ```bash
 git clone https://github.com/GilangAdhiP/Beliyu.git
-```
-
-### Masuk ke Direktori Proyek
-
-```bash
 cd Beliyu
-```
-
-### Instalasi Dependensi
-
-```bash
 npm ci
 ```
 
-Jika PowerShell Windows memblokir eksekusi skrip npm, gunakan:
+Buat file `.env.local` di direktori utama proyek dengan variabel berikut:
 
-```powershell
-npm.cmd ci
-```
-
----
-
-## Konfigurasi Environment
-
-Buat file `.env.local` pada direktori utama proyek.
-
-```env
+```dotenv
 NEXT_PUBLIC_SUPABASE_URL=
 NEXT_PUBLIC_SUPABASE_ANON_KEY=
 SUPABASE_SERVICE_ROLE_KEY=
@@ -434,92 +283,50 @@ BREVO_SENDER_NAME=Beliyu
 APP_URL=http://localhost:3000
 ```
 
-Isi konfigurasi menggunakan kredensial layanan milik sendiri.
+Isi nilai dengan konfigurasi milik sendiri. Database Supabase juga harus memiliki skema, RPC, kebijakan akses, dan konfigurasi autentikasi yang sesuai dengan aplikasi. Instalasi dependensi dan pengisian variabel saja belum cukup untuk menyiapkan backend baru.
 
-**Penting:**
-
-- Jangan mengunggah file `.env.local` ke GitHub.
-- Jangan membagikan Service Role Key atau Brevo API Key.
-- Database Supabase harus memiliki skema, fungsi RPC, kebijakan RLS, dan konfigurasi autentikasi yang sesuai.
-- Instalasi dependensi saja belum cukup untuk menyiapkan backend Beliyu baru.
-
-### Menjalankan Development Server
+Jalankan aplikasi:
 
 ```bash
 npm run dev
 ```
 
-Akses melalui:
+Buka [http://localhost:3000](http://localhost:3000).
 
-```text
-http://localhost:3000
-```
-
-### Production Build
+Untuk build produksi:
 
 ```bash
 npm run build
-```
-
-### Menjalankan Production Server
-
-```bash
 npm run start
 ```
 
----
+Pada PowerShell Windows, gunakan `npm.cmd` sebagai pengganti `npm` jika eksekusi skrip npm diblokir.
 
 ## Deployment
 
-Beliyu dipublikasikan menggunakan Vercel dan terhubung dengan repository GitHub.
-
-Konfigurasi environment variables produksi dikelola melalui dashboard Vercel.
-
-**Live Demo:**
-
-[https://beliyu.vercel.app/](https://beliyu.vercel.app/)
-
----
+Aplikasi dipublikasikan melalui Vercel dan terhubung dengan repository GitHub. Konfigurasi environment variables produksi dikelola melalui dashboard Vercel.
 
 ## Keamanan dan Privasi
 
-Beliyu menerapkan beberapa mekanisme pembatasan akses, antara lain:
-
-- Autentikasi menggunakan Supabase Auth.
-- Pemisahan akses Customer dan Administrator.
-- Row Level Security pada tabel database.
-- Validasi data transaksi.
-- Pembatasan akses terhadap fungsi database.
-- Penyimpanan hash token pembayaran.
-- Penyimpanan kredensial layanan dalam environment variables.
-- Konfirmasi password untuk penghapusan akun.
-- Anonimisasi informasi tertentu dari transaksi akun yang dihapus.
-
-Pengguna disarankan menjaga kerahasiaan password, kode transaksi, kode tiket, dan informasi akun.
-
-Untuk kegiatan demonstrasi, gunakan data pengujian serta email khusus demo. Hindari menampilkan informasi pribadi, kode transaksi yang dapat digunakan, dan kredensial administrator kepada publik.
-
-Beliyu merupakan prototipe akademik dan belum melalui audit keamanan menyeluruh untuk penggunaan komersial.
-
----
+- Aplikasi menggunakan autentikasi Supabase dan pembatasan akses berdasarkan peran.
+- Row Level Security (RLS) digunakan pada tabel database.
+- Kredensial layanan backend disimpan sebagai environment variables server.
+- Jangan memasukkan `.env.local`, password, API key, atau data pelanggan ke repository.
+- Proyek ini merupakan prototipe akademik, bukan sistem pembayaran produksi yang telah diaudit secara menyeluruh.
 
 ## Tim Pengembang
 
-Beliyu dikembangkan sebagai proyek kelompok mata kuliah E-Commerce yang beranggotakan 7 orang.
+Proyek kelompok mata kuliah E-Commerce — 7 anggota.
 
----
+<!-- Tambahkan nama dan NPM anggota setelah mendapat persetujuan untuk publikasi. -->
 
 ## Status Proyek
 
-Beliyu merupakan prototipe akademik yang telah melalui pengembangan, pengujian fitur utama, dan deployment.
-
-Aplikasi dapat digunakan untuk mendemonstrasikan konsep e-commerce produk digital dari sisi pengguna maupun administrator.
-
-Pengembangan untuk transaksi uang nyata, integrasi penyedia top up, dan penggunaan komersial memerlukan penyesuaian serta pengujian lebih lanjut.
+Prototipe akademik untuk demonstrasi implementasi e-commerce produk digital.
 
 ---
 
 <div align="center">
-  <strong>BELIYU</strong>
-  <p>Academic E-Commerce Project</p>
+  <strong>BELIYU</strong><br />
+  Academic E-Commerce Project
 </div>
