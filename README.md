@@ -23,16 +23,16 @@ Beliyu menyediakan antarmuka responsif untuk pengguna dan administrator, dengan 
 
 ## Fitur Aplikasi
 
-| Sisi pengguna                         | Sisi administrator                     |
-| ------------------------------------- | -------------------------------------- |
-| Katalog game dan pilihan nominal      | Dashboard statistik transaksi          |
-| Pemesanan sebagai tamu atau pelanggan | Pengelolaan produk game                |
-| Registrasi dan login                  | Pengaturan nominal dan harga           |
-| Simulasi pembayaran QR                | Pengaturan status aktif produk         |
-| Bukti transaksi melalui email         | Pemantauan transaksi dan status top up |
-| Riwayat dan pelacakan transaksi       | Laporan penjualan                      |
-| Pengajuan dan pelacakan komplain      | Balasan dan penyelesaian komplain      |
-| Pengelolaan profil dan akun           | Pemantauan jumlah pelanggan            |
+| Sisi pengguna | Sisi administrator |
+| --- | --- |
+| Katalog game dan pilihan nominal | Dashboard statistik transaksi |
+| Pemesanan sebagai tamu atau pelanggan | Pengelolaan produk game |
+| Registrasi dan login | Pengaturan nominal dan harga |
+| Simulasi pembayaran QR | Pengaturan status aktif produk |
+| Bukti transaksi melalui email | Pemantauan transaksi dan status top up |
+| Riwayat dan pelacakan transaksi | Laporan penjualan |
+| Pengajuan dan pelacakan komplain | Balasan dan penyelesaian komplain |
+| Pengelolaan profil dan akun | Pemantauan jumlah pelanggan |
 
 ## Alur Transaksi
 
@@ -50,20 +50,20 @@ flowchart TD
 
 ## Teknologi
 
-| Teknologi    | Fungsi                                     |
-| ------------ | ------------------------------------------ |
-| Next.js      | Framework aplikasi web dan API server      |
-| React        | Antarmuka pengguna                         |
-| Tailwind CSS | Styling dan tata letak responsif           |
-| Supabase     | Database, autentikasi, dan layanan backend |
-| PostgreSQL   | Penyimpanan data relasional                |
-| Brevo        | Pengiriman email transaksi                 |
-| GitHub       | Version control dan repository             |
-| Vercel       | Deployment aplikasi                        |
+| Teknologi | Fungsi |
+| --- | --- |
+| Next.js | Framework aplikasi web dan API server |
+| React | Antarmuka pengguna |
+| Tailwind CSS | Styling dan tata letak responsif |
+| Supabase | Database, autentikasi, dan layanan backend |
+| PostgreSQL | Penyimpanan data relasional |
+| Brevo | Pengiriman email transaksi |
+| GitHub | Version control dan repository |
+| Vercel | Deployment aplikasi |
 
 ## Panduan Penggunaan Aplikasi
 
-Panduan berikut menggunakan tangkapan layar aplikasi Beliyu yang sudah dipublikasikan. Data akun, alamat email, kode transaksi, kode tiket, dan QR yang dapat dipindai telah disamarkan pada gambar yang relevan. Seluruh pembelian adalah **simulasi**, bukan pembayaran uang asli atau pengiriman saldo game.
+Panduan berikut menggunakan tangkapan layar aplikasi Beliyu yang sudah dipublikasikan. Data akun, alamat email, kode transaksi, kode tiket, dan QR yang dapat dipindai telah diburamkan pada gambar yang relevan. Seluruh pembelian adalah **simulasi**, bukan pembayaran uang asli atau pengiriman saldo game.
 
 ### A. Pengguna tanpa akun (Guest)
 
@@ -95,7 +95,7 @@ Setelah pesanan dibuat, halaman pembayaran menampilkan QR simulasi. Buka QR deng
 
 ![Halaman konfirmasi setelah QR dipindai](docs/screenshots/11b-konfirmasi-qr.jpg)
 
-_Contoh tampilan QR dan konfirmasi diambil dari akun demo Customer; alurnya sama untuk Guest. QR pada dokumentasi disamarkan._
+*Contoh tampilan QR dan konfirmasi diambil dari akun demo Customer; alurnya sama untuk Guest. QR pada dokumentasi diburamkan.*
 
 #### 5. Periksa hasil transaksi
 
@@ -253,7 +253,7 @@ Pada **Dashboard**, gulir ke Grafik penjualan simulasi dan Produk terlaris. Pili
 
 ![Laporan penjualan](docs/screenshots/29-laporan-penjualan.jpg)
 
-> **Dokumentasi gambar:** Tangkapan layar halaman Guest, Customer, dan Admin diambil dari aplikasi yang berjalan. Data sensitif disamarkan; tangkapan layar dari kotak masuk email tidak disertakan.
+> **Dokumentasi gambar:** Tangkapan layar halaman Guest, Customer, dan Admin diambil dari aplikasi yang berjalan. Data sensitif diburamkan; tangkapan layar dari kotak masuk email tidak disertakan.
 
 ## Struktur Proyek
 
