@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="public/images/logoapp.png" alt="Beliyu" width="140" />
+  <img src="public/images/logoapp.png" alt="Beliyu" width="500" />
 
   <h1>BELIYU</h1>
 
