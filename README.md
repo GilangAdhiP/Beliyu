@@ -23,16 +23,16 @@ Beliyu menyediakan antarmuka responsif untuk pengguna dan administrator, dengan 
 
 ## Fitur Aplikasi
 
-| Sisi pengguna | Sisi administrator |
-| --- | --- |
-| Katalog game dan pilihan nominal | Dashboard statistik transaksi |
-| Pemesanan sebagai tamu atau pelanggan | Pengelolaan produk game |
-| Registrasi dan login | Pengaturan nominal dan harga |
-| Simulasi pembayaran QR | Pengaturan status aktif produk |
-| Bukti transaksi melalui email | Pemantauan transaksi dan status top up |
-| Riwayat dan pelacakan transaksi | Laporan penjualan |
-| Pengajuan dan pelacakan komplain | Balasan dan penyelesaian komplain |
-| Pengelolaan profil dan akun | Pemantauan data pelanggan |
+| Sisi pengguna                         | Sisi administrator                     |
+| ------------------------------------- | -------------------------------------- |
+| Katalog game dan pilihan nominal      | Dashboard statistik transaksi          |
+| Pemesanan sebagai tamu atau pelanggan | Pengelolaan produk game                |
+| Registrasi dan login                  | Pengaturan nominal dan harga           |
+| Simulasi pembayaran QR                | Pengaturan status aktif produk         |
+| Bukti transaksi melalui email         | Pemantauan transaksi dan status top up |
+| Riwayat dan pelacakan transaksi       | Laporan penjualan                      |
+| Pengajuan dan pelacakan komplain      | Balasan dan penyelesaian komplain      |
+| Pengelolaan profil dan akun           | Pemantauan jumlah pelanggan            |
 
 ## Alur Transaksi
 
@@ -50,20 +50,20 @@ flowchart TD
 
 ## Teknologi
 
-| Teknologi | Fungsi |
-| --- | --- |
-| Next.js | Framework aplikasi web dan API server |
-| React | Antarmuka pengguna |
-| Tailwind CSS | Styling dan tata letak responsif |
-| Supabase | Database, autentikasi, dan layanan backend |
-| PostgreSQL | Penyimpanan data relasional |
-| Brevo | Pengiriman email transaksi |
-| GitHub | Version control dan repository |
-| Vercel | Deployment aplikasi |
+| Teknologi    | Fungsi                                     |
+| ------------ | ------------------------------------------ |
+| Next.js      | Framework aplikasi web dan API server      |
+| React        | Antarmuka pengguna                         |
+| Tailwind CSS | Styling dan tata letak responsif           |
+| Supabase     | Database, autentikasi, dan layanan backend |
+| PostgreSQL   | Penyimpanan data relasional                |
+| Brevo        | Pengiriman email transaksi                 |
+| GitHub       | Version control dan repository             |
+| Vercel       | Deployment aplikasi                        |
 
 ## Panduan Penggunaan Aplikasi
 
-Panduan berikut menggunakan gambar dari tampilan Beliyu. Seluruh pembelian adalah **simulasi**, bukan pembayaran uang asli atau pengiriman saldo game.
+Panduan berikut menggunakan tangkapan layar aplikasi Beliyu yang sudah dipublikasikan. Data akun, alamat email, kode transaksi, kode tiket, dan QR yang dapat dipindai telah disamarkan pada gambar yang relevan. Seluruh pembelian adalah **simulasi**, bukan pembayaran uang asli atau pengiriman saldo game.
 
 ### A. Pengguna tanpa akun (Guest)
 
@@ -91,14 +91,19 @@ Masukkan ID pengguna game dan Zone ID jika diperlukan. Pilih nominal top up, isi
 
 Setelah pesanan dibuat, halaman pembayaran menampilkan QR simulasi. Buka QR dengan perangkat yang dapat memindainya, lalu ikuti konfirmasi simulasi. QR berlaku selama 15 menit. Tidak perlu mentransfer uang.
 
-<!-- SLOT: ![Halaman QR pembayaran simulasi](docs/screenshots/11-qr-simulasi.jpg) -->
+![Halaman QR pembayaran simulasi](docs/screenshots/11-qr-simulasi.jpg)
+
+![Halaman konfirmasi setelah QR dipindai](docs/screenshots/11b-konfirmasi-qr.jpg)
+
+_Contoh tampilan QR dan konfirmasi diambil dari akun demo Customer; alurnya sama untuk Guest. QR pada dokumentasi disamarkan._
 
 #### 5. Periksa hasil transaksi
 
 Setelah konfirmasi berhasil, status pembayaran diperbarui. Simpan kode transaksi BLY-SIM untuk pelacakan. Bukti transaksi dikirim melalui email apabila layanan email berhasil mengirimkannya.
 
-<!-- SLOT: ![Pembayaran simulasi berhasil](docs/screenshots/12-pembayaran-berhasil.jpg) -->
-<!-- SLOT: ![Bukti transaksi melalui email](docs/screenshots/13-bukti-email.jpg) -->
+![Pembayaran simulasi berhasil](docs/screenshots/12-pembayaran-berhasil.jpg)
+
+Periksa kotak masuk dan folder spam pada email pesanan. Tangkapan layar kotak masuk tidak disertakan untuk menjaga privasi.
 
 #### 6. Buka pusat bantuan
 
@@ -112,7 +117,7 @@ Klik **Lacak Transaksi**. Masukkan kode transaksi berawalan BLY-SIM dan email se
 
 ![Formulir lacak transaksi](docs/screenshots/05-lacak-transaksi.jpg)
 
-<!-- SLOT: ![Hasil pelacakan transaksi](docs/screenshots/14-hasil-lacak-transaksi.jpg) -->
+![Hasil pelacakan transaksi](docs/screenshots/14-hasil-lacak-transaksi.jpg)
 
 #### 8. Ajukan komplain
 
@@ -128,7 +133,7 @@ Pilih **Lacak Komplain**, masukkan kode tiket BLY-CS dan email sesuai komplain. 
 
 ![Formulir lacak komplain](docs/screenshots/07-lacak-komplain.jpg)
 
-<!-- SLOT: ![Detail tiket dan percakapan](docs/screenshots/15-detail-komplain.jpg) -->
+![Detail tiket dan percakapan](docs/screenshots/15-detail-komplain.jpg)
 
 > **Perbedaan kode:** BLY-SIM digunakan untuk melacak transaksi; BLY-CS digunakan untuk melacak tiket komplain.
 
@@ -146,7 +151,7 @@ Isi nama, email, password, dan konfirmasi password. Klik **Daftar** lalu periksa
 
 ![Formulir pendaftaran akun](docs/screenshots/09-registrasi.jpg)
 
-<!-- SLOT: ![Email konfirmasi akun](docs/screenshots/16-konfirmasi-akun.jpg) -->
+Buka tautan konfirmasi yang masuk ke email sendiri. Tangkapan layar kotak masuk tidak disertakan untuk menjaga privasi.
 
 #### 3. Masuk ke akun
 
@@ -158,28 +163,34 @@ Kembali ke halaman Login dan gunakan email serta password yang telah terdaftar.
 
 Pilih menu **Akun** untuk mengakses fitur pelanggan, seperti profil, riwayat transaksi, dan komplain.
 
-<!-- SLOT: ![Dashboard customer](docs/screenshots/17-akun-customer.jpg) -->
+![Dashboard customer](docs/screenshots/17-akun-customer.jpg)
 
 #### 5. Lakukan top up dan periksa riwayat
 
 Pilih game dan ikuti proses top up seperti pada panduan Guest. Setelah selesai, buka menu riwayat untuk melihat transaksi yang terkait dengan akun tersebut.
 
-![Contoh proses pemesanan](docs/screenshots/03-pemesanan.jpg)
+![Contoh pemesanan saat login](docs/screenshots/11a-pemesanan-customer.jpg)
 
-<!-- SLOT: ![Riwayat transaksi customer](docs/screenshots/18-riwayat-transaksi.jpg) -->
+![Riwayat transaksi customer](docs/screenshots/18-riwayat-transaksi.jpg)
 
 #### 6. Ajukan dan pantau komplain
 
 Buka fitur komplain, pilih transaksi yang sesuai, isi kendala, dan kirimkan laporan. Pantau status serta balasan administrator.
 
-<!-- SLOT: ![Komplain customer](docs/screenshots/19-komplain-customer.jpg) -->
+![Komplain customer](docs/screenshots/19-komplain-customer.jpg)
+
+Klik **Ajukan komplain** untuk membuka formulir.
+
+![Formulir komplain Customer](docs/screenshots/19a-form-komplain-customer.jpg)
 
 #### 7. Kelola akun
 
 Pengguna dapat mengelola profil, mengganti password, keluar dari akun, atau menghapus akun dengan konfirmasi password. Penghapusan akun menghilangkan akses ke riwayat akun lama; lakukan hanya pada akun demo jika sedang menguji fitur ini.
 
-<!-- SLOT: ![Pengaturan profil dan akun](docs/screenshots/20-pengaturan-akun.jpg) -->
-<!-- SLOT: ![Konfirmasi hapus akun](docs/screenshots/21-hapus-akun.jpg) -->
+![Pengaturan profil dan akun](docs/screenshots/20-pengaturan-akun.jpg)
+
+![Formulir perubahan password](docs/screenshots/20a-ubah-password.jpg)
+![Konfirmasi hapus akun](docs/screenshots/21-hapus-akun.jpg)
 
 #### 8. Lupa password
 
@@ -201,46 +212,48 @@ Buka Login dan masuk menggunakan akun administrator yang berwenang.
 
 Dashboard menampilkan ringkasan transaksi, pembayaran simulasi, penjualan, pengguna, produk, dan komplain.
 
-<!-- SLOT: ![Dashboard administrator](docs/screenshots/22-dashboard-admin.jpg) -->
+![Dashboard administrator](docs/screenshots/22-dashboard-admin.jpg)
 
 #### 3. Kelola produk game
 
-Buka pengelolaan game. Admin dapat menambah atau mengubah data game, gambar, serta status aktif produk.
+Pada menu **Produk**, admin dapat menambah atau mengubah data game, gambar, serta status aktif produk. Gunakan tombol tambah produk untuk membuka formulir produk baru.
 
-<!-- SLOT: ![Pengelolaan game admin](docs/screenshots/23-kelola-game.jpg) -->
+![Pengelolaan game admin](docs/screenshots/23-kelola-game.jpg)
+
+![Formulir tambah game](docs/screenshots/23a-tambah-produk.jpg)
 
 #### 4. Kelola nominal dan harga
 
 Pilih game yang ingin dikelola. Tambahkan atau ubah pilihan nominal, harga, dan status ketersediaannya.
 
-<!-- SLOT: ![Pengelolaan nominal dan harga](docs/screenshots/24-kelola-nominal.jpg) -->
+![Pengelolaan nominal dan harga](docs/screenshots/24-kelola-nominal.jpg)
 
 #### 5. Pantau transaksi
 
 Buka menu transaksi untuk melihat data pesanan dan status pembayaran, termasuk transaksi Guest dan Customer. Status pembayaran simulasi diperbarui setelah QR dikonfirmasi.
 
-<!-- SLOT: ![Daftar transaksi admin](docs/screenshots/25-transaksi-admin.jpg) -->
+![Daftar transaksi admin](docs/screenshots/25-transaksi-admin.jpg)
 
 #### 6. Tangani komplain
 
 Buka menu komplain, pilih tiket, baca keluhan, dan kirim tanggapan atau gunakan chat cepat. Kelola status tiket dari Menunggu, Diproses, hingga Selesai sesuai kondisi penanganan.
 
-<!-- SLOT: ![Pengelolaan komplain](docs/screenshots/26-komplain-admin.jpg) -->
-<!-- SLOT: ![Balasan dan chat cepat admin](docs/screenshots/27-chat-cepat-admin.jpg) -->
+![Pengelolaan komplain](docs/screenshots/26-komplain-admin.jpg)
+![Balasan dan chat cepat admin](docs/screenshots/27-chat-cepat-admin.jpg)
 
-#### 7. Periksa pelanggan
+#### 7. Pantau jumlah pelanggan
 
-Buka bagian pengelolaan atau pemantauan pengguna untuk melihat data pelanggan terdaftar.
+Pada **Dashboard**, kartu Pelanggan Terdaftar menampilkan jumlah akun pelanggan.
 
-<!-- SLOT: ![Daftar pelanggan admin](docs/screenshots/28-pelanggan-admin.jpg) -->
+![Jumlah pelanggan terdaftar pada Dashboard](docs/screenshots/22-dashboard-admin.jpg)
 
 #### 8. Lihat laporan penjualan
 
-Buka laporan penjualan untuk melihat rangkuman transaksi simulasi. Gunakan fitur ekspor laporan yang tersedia bila diperlukan.
+Pada **Dashboard**, gulir ke Grafik penjualan simulasi dan Produk terlaris. Pilih periode 7 hari atau 30 hari untuk melihat grafik. Nilai penjualan merupakan hasil simulasi, bukan pendapatan nyata.
 
-<!-- SLOT: ![Laporan penjualan](docs/screenshots/29-laporan-penjualan.jpg) -->
+![Laporan penjualan](docs/screenshots/29-laporan-penjualan.jpg)
 
-> **Dokumentasi gambar:** Gambar halaman publik di atas diambil dari aplikasi yang berjalan. Gambar hasil pembayaran, halaman setelah login, dan bagian admin belum tersedia. Langkahnya tetap ditulis agar panduan dapat dilengkapi tanpa menampilkan kredensial atau data pribadi.
+> **Dokumentasi gambar:** Tangkapan layar halaman Guest, Customer, dan Admin diambil dari aplikasi yang berjalan. Data sensitif disamarkan; tangkapan layar dari kotak masuk email tidak disertakan.
 
 ## Struktur Proyek
 
