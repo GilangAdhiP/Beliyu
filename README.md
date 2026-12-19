@@ -23,16 +23,16 @@ Beliyu menyediakan antarmuka responsif untuk pengguna dan administrator, dengan 
 
 ## Fitur Aplikasi
 
-| Sisi pengguna | Sisi administrator |
-| --- | --- |
-| Katalog game dan pilihan nominal | Dashboard statistik transaksi |
-| Pemesanan sebagai tamu atau pelanggan | Pengelolaan produk game |
-| Registrasi dan login | Pengaturan nominal dan harga |
-| Simulasi pembayaran QR | Pengaturan status aktif produk |
-| Bukti transaksi melalui email | Pemantauan transaksi dan status top up |
-| Riwayat dan pelacakan transaksi | Laporan penjualan |
-| Pengajuan dan pelacakan komplain | Balasan dan penyelesaian komplain |
-| Pengelolaan profil dan akun | Pemantauan data pelanggan |
+| Sisi pengguna                         | Sisi administrator                     |
+| ------------------------------------- | -------------------------------------- |
+| Katalog game dan pilihan nominal      | Dashboard statistik transaksi          |
+| Pemesanan sebagai tamu atau pelanggan | Pengelolaan produk game                |
+| Registrasi dan login                  | Pengaturan nominal dan harga           |
+| Simulasi pembayaran QR                | Pengaturan status aktif produk         |
+| Bukti transaksi melalui email         | Pemantauan transaksi dan status top up |
+| Riwayat dan pelacakan transaksi       | Laporan penjualan                      |
+| Pengajuan dan pelacakan komplain      | Balasan dan penyelesaian komplain      |
+| Pengelolaan profil dan akun           | Pemantauan data pelanggan              |
 
 ## Alur Transaksi
 
@@ -50,16 +50,16 @@ flowchart TD
 
 ## Teknologi
 
-| Teknologi | Fungsi |
-| --- | --- |
-| Next.js | Framework aplikasi web dan API server |
-| React | Antarmuka pengguna |
-| Tailwind CSS | Styling dan tata letak responsif |
-| Supabase | Database, autentikasi, dan layanan backend |
-| PostgreSQL | Penyimpanan data relasional |
-| Brevo | Pengiriman email transaksi |
-| GitHub | Version control dan repository |
-| Vercel | Deployment aplikasi |
+| Teknologi    | Fungsi                                     |
+| ------------ | ------------------------------------------ |
+| Next.js      | Framework aplikasi web dan API server      |
+| React        | Antarmuka pengguna                         |
+| Tailwind CSS | Styling dan tata letak responsif           |
+| Supabase     | Database, autentikasi, dan layanan backend |
+| PostgreSQL   | Penyimpanan data relasional                |
+| Brevo        | Pengiriman email transaksi                 |
+| GitHub       | Version control dan repository             |
+| Vercel       | Deployment aplikasi                        |
 
 ## Tampilan Aplikasi
 
@@ -142,16 +142,6 @@ Aplikasi dipublikasikan melalui Vercel dan terhubung dengan repository GitHub. K
 - Kredensial layanan backend disimpan sebagai environment variables server.
 - Jangan memasukkan `.env.local`, password, API key, atau data pelanggan ke repository.
 - Proyek ini merupakan prototipe akademik, bukan sistem pembayaran produksi yang telah diaudit secara menyeluruh.
-
-## Video Demonstrasi
-
-Video demonstrasi fitur pengguna dan administrator akan ditambahkan setelah dipublikasikan di YouTube.
-
-## Tim Pengembang
-
-Proyek kelompok mata kuliah E-Commerce — 7 anggota.
-
-<!-- Tambahkan nama dan NPM anggota setelah mendapat persetujuan untuk publikasi. -->
 
 ## Status Proyek
 
